@@ -16,3 +16,12 @@ bash verification/verify.sh
 Kontroly nepoužívají testovací balíčky, JSON ani XML. Pomocný otisk v `TournamentChecks` porovnává hodnoty stavu před a po operaci pomocí obyčejných řetězců; není to formát ukládání aplikace.
 
 Podrobnosti: [ověření a ruční kontrola](../docs/overeni.md), [použití programu](../docs/pouziti-programu.md).
+
+<!-- README mascot -->
+<p align="center">
+  <a href="https://commons.wikimedia.org/wiki/File:Cute-girl.svg">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Cute-girl.svg/500px-Cute-girl.svg.png" alt="Anime girl with a tablet" width="220">
+  </a>
+  <br>
+  <sub>Art by <a href="https://commons.wikimedia.org/wiki/File:Cute-girl.svg">bogdan</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></sub>
+</p>
